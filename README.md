@@ -26,5 +26,7 @@ Onderweg voeg je zelf nog een `.gitignore` en een extra pagina toe. Hoe en wanne
 Een ingevulde wiki over Harry Potter zou beginnen met een inleiding als deze:
 
 > # The Witcher Compendium
+>
+> Welkom bij The Witcher Compendium, een wiki die volledig gewijd is aan het universum van The Witcher. Hier ontdek je de uitgebreide wereld, gecreëerd door Andrzej Sapkowski, vol magie, monsters, koninkrijken en bijzondere personages. Leer meer over Geralt of Rivia, Ciri, Yennefer en vele anderen. Ontdek verschillende monstersoorten, Witcher-scholen, legendarische wapens en mysterieuze locaties verspreid over het Continent. Verken de rijke geschiedenis, politieke conflicten en eeuwenoude legendes van deze wereld. Of je nu een nieuwe fan bent of het universum al jaren kent, deze wiki is jouw gids door de wereld van The Witcher.
 
 Kies gerust hetzelfde universum als een klasgenoot: enkel identieke teksten zijn een probleem.
